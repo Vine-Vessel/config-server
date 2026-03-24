@@ -1,0 +1,12 @@
+server:
+  port:8080
+
+spring:
+  cloud:
+    config:
+      server:
+        git:
+         bootstrap: true
+         uri: https://github.com/Vine-Vessel/config-server
+         clone-on-start: true
+
